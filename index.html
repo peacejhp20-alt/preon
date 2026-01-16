@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>pre:on | Coming Soon</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#70b8db",
+                        "background-light": "#ffffff",
+                        "background-dark": "#1c1e22",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .dark .glass-effect {
+            background: rgba(28, 30, 34, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .phone-frame {
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-[#121517] dark:text-white transition-colors duration-300">
+<!-- Main Background Wrapper -->
+<div class="relative min-h-screen w-full flex flex-col overflow-x-hidden">
+<!-- Atmospheric Background Image -->
+<div class="fixed inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-white/60 via-transparent to-white/80 dark:from-background-dark/80 dark:to-background-dark/90 z-10"></div>
+<div class="w-full h-full bg-cover bg-center" data-alt="Blurred soft green foliage and serene nature background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAVBkoLte_745g1fD-UsPEx8xmYlvhNDUCnx68sdEolMvS9I4tmBfX2omvBsVu0WyddNdiCTtoeC6QjG7VG9p9f13YNPY7SJCGLGKzuaNIabhg68mosxJ57ytkRsZKXl88iAoPPFYoURIqzl2dtjWs-Cw4ZPfNgHG8BRj_f9EZ1o9QalEnk_CHFFatp53lub1uIP0Dqa_Tx7z9yb8XUv0eOO-m5xp5GdX3Qoz50rA3BWrZ3Txwhq_ovGULGTfFNyFUB4_bCs2nPGT0');">
+</div>
+</div>
+<!-- Navigation -->
+<header class="relative z-20 w-full px-6 lg:px-20 py-8 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<div class="size-8 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</g>
+<defs>
+<clippath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-xl font-extrabold tracking-tighter">pre:on</h2>
+</div>
+<button class="px-6 py-2 rounded-full border border-[#121517]/10 dark:border-white/10 hover:bg-white/20 transition-all text-sm font-bold">
+                Contact Us
+            </button>
+</header>
+<!-- Hero Content -->
+<main class="relative z-20 flex-1 flex flex-col items-center justify-center px-6 text-center max-w-5xl mx-auto py-12">
+<div class="mb-12 space-y-4">
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest mb-4">
+                    Waitlist is now open
+                </span>
+<h1 class="text-5xl md:text-7xl font-black tracking-tight leading-[1.1]">
+                    곧 만나요, <span class="text-primary">pre:on</span>
+</h1>
+<p class="text-lg md:text-xl text-[#677a83] dark:text-gray-400 max-w-2xl mx-auto font-light leading-relaxed">
+                    Coming Soon. Your journey to proactive wellness begins with data-driven calm.
+                </p>
+</div>
+<!-- Central Device Visualization -->
+<div class="relative w-full max-w-[320px] mb-16 group">
+<!-- Phone Mockup -->
+<div class="phone-frame aspect-[9/18.5] w-full rounded-[3rem] p-3 bg-[#121517] border-[6px] border-[#30343A] overflow-hidden relative">
+<div class="w-full h-full rounded-[2.5rem] overflow-hidden relative bg-white dark:bg-background-dark">
+<!-- Simulated Screen Content -->
+<div class="absolute inset-0 flex flex-col p-6 space-y-6">
+<div class="flex justify-between items-center">
+<div class="size-8 rounded-full bg-primary/20"></div>
+<span class="material-symbols-outlined text-gray-300">more_horiz</span>
+</div>
+<!-- Blur Effect on Graph for Tease -->
+<div class="flex-1 rounded-2xl bg-gray-50 dark:bg-gray-800/50 p-4 flex flex-col justify-end space-y-4 relative overflow-hidden">
+<div class="absolute inset-0 flex items-center justify-center backdrop-blur-sm z-10">
+<span class="text-primary font-bold text-xs uppercase tracking-tighter opacity-60">Insight Preview</span>
+</div>
+<div class="h-24 w-full flex items-end gap-2">
+<div class="flex-1 bg-primary/30 rounded-t-lg h-[60%]"></div>
+<div class="flex-1 bg-primary/50 rounded-t-lg h-[80%]"></div>
+<div class="flex-1 bg-primary/20 rounded-t-lg h-[40%]"></div>
+<div class="flex-1 bg-primary rounded-t-lg h-[95%]"></div>
+<div class="flex-1 bg-primary/40 rounded-t-lg h-[55%]"></div>
+</div>
+<div class="space-y-2">
+<div class="h-4 w-3/4 bg-gray-200 dark:bg-gray-700 rounded-full"></div>
+<div class="h-4 w-1/2 bg-gray-100 dark:bg-gray-800 rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Glassmorphism Floating Elements -->
+<div class="absolute -right-12 top-1/4 glass-effect p-4 rounded-2xl shadow-xl w-32 hidden md:block">
+<span class="material-symbols-outlined text-primary mb-2">favorite</span>
+<div class="h-2 w-full bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[70%]"></div>
+</div>
+</div>
+<div class="absolute -left-12 bottom-1/4 glass-effect p-4 rounded-2xl shadow-xl w-32 hidden md:block">
+<span class="material-symbols-outlined text-green-400 mb-2">bedtime</span>
+<p class="text-[10px] font-bold text-[#677a83]">Deep Sleep</p>
+<p class="text-sm font-black">7h 20m</p>
+</div>
+</div>
+<!-- Subscription Form -->
+<div class="w-full max-w-lg mb-20">
+<div class="glass-effect p-2 rounded-2xl flex flex-col md:flex-row gap-2 shadow-2xl">
+<input class="flex-1 bg-transparent border-none focus:ring-0 px-4 py-4 text-base placeholder:text-[#677a83]/60 font-medium" placeholder="Enter your email address" type="email"/>
+<button class="bg-primary hover:bg-primary/90 text-white font-bold px-8 py-4 rounded-xl transition-all active:scale-95 shadow-lg shadow-primary/25">
+                        Stay Updated
+                    </button>
+</div>
+<p class="mt-4 text-xs text-[#677a83] dark:text-gray-500 font-medium">
+                    Be the first to experience proactive health. No spam, only progress.
+                </p>
+</div>
+<!-- Features Quick View -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full border-t border-[#121517]/5 dark:border-white/5 pt-16">
+<div class="flex flex-col items-center gap-4">
+<div class="size-12 rounded-2xl bg-white dark:bg-gray-800 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary">insights</span>
+</div>
+<div>
+<h3 class="font-bold text-lg">Smart Data</h3>
+<p class="text-sm text-[#677a83] font-light">Precision health tracking simplified.</p>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="size-12 rounded-2xl bg-white dark:bg-gray-800 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary">spa</span>
+</div>
+<div>
+<h3 class="font-bold text-lg">Calm Interface</h3>
+<p class="text-sm text-[#677a83] font-light">Design that breathes with you.</p>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="size-12 rounded-2xl bg-white dark:bg-gray-800 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary">clinical_notes</span>
+</div>
+<div>
+<h3 class="font-bold text-lg">Proactive Care</h3>
+<p class="text-sm text-[#677a83] font-light">Anticipate your body's needs.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="relative z-20 w-full px-6 py-10 flex flex-col md:flex-row justify-between items-center gap-6 text-xs text-[#677a83] dark:text-gray-500 font-medium border-t border-[#121517]/5 dark:border-white/5">
+<div class="flex gap-8">
+<a class="hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="hover:text-primary transition-colors" href="#">Twitter</a>
+<a class="hover:text-primary transition-colors" href="#">LinkedIn</a>
+</div>
+<p>© 2024 pre:on Wellness. All rights reserved.</p>
+</footer>
+</div>
+</body></html>
